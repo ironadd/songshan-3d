@@ -1,8 +1,13 @@
 # 嵩山 · 少林寺与书册崖 ｜ Mount Song
 
-[进入网页版](https://ironadd.github.io/songshan-3d/)　·　[下载 Blender 工程与 GLB](https://github.com/ironadd/songshan-3d/releases/latest/download/songshan-3d-models.zip)　·　[发行记录](https://github.com/ironadd/songshan-3d/releases)
+**[在线游览 · Live tour ↗](https://ironadd.github.io/songshan-3d/)**　·　[模型下载 · Blender + GLB](https://github.com/ironadd/songshan-3d/releases/latest/download/songshan-3d-models.zip)　·　[山河入境 · Explore China in 3D](https://ironadd.github.io/)
+
+从少林寺看塔林，沿三皇寨山脊走过连天吊桥，在书册崖看岩层。<br>
+[Thread your way through the Pagoda Forest](https://ironadd.github.io/songshan-3d/#pagodas/walk/3/0) near Shaolin Temple. On the ridge trail, cross the suspension bridge and look for the book-like layers of Shuce Cliff.
 
 [![少林寺山门 · Blender 实际模型渲染](docs/preview.jpg)](https://ironadd.github.io/songshan-3d/)
+
+[发行记录](https://github.com/ironadd/songshan-3d/releases)
 
 站在少林寺前，看朱墙上的两扇圆窗和横匾，穿过山门、碑廊和天王殿，一路走到大雄宝殿前。也可以从三皇寨南门出发，登好汉坡，到禅院外远看石峰。穿过石门，沿连天吊桥进入峡谷北侧，走完书册崖腰间的悬空栈道，沿梯子沟下山，经过古柏和塔林回到少林寺。
 
@@ -66,3 +71,21 @@ python tools/stone.py
 produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
 
 The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30.
+
+## 下一站 · Where to next?
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="https://ironadd.github.io/taishan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/taishan.webp" alt="泰山 · Mount Tai"><br><strong>泰山</strong><br><sub>Mount Tai</sub></a><br><a href="https://github.com/ironadd/taishan-3d">源码 · Code</a></td>
+<td align="center" width="33%"><a href="https://ironadd.github.io/wudangshan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/wudangshan.webp" alt="武当山 · Wudang Mountains"><br><strong>武当山</strong><br><sub>Wudang Mountains</sub></a><br><a href="https://github.com/ironadd/wudangshan-3d">源码 · Code</a></td>
+<td align="center" width="33%"><a href="https://ironadd.github.io/huashan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/huashan.webp" alt="华山 · Mount Hua"><br><strong>华山</strong><br><sub>Mount Hua</sub></a><br><a href="https://github.com/ironadd/huashan-3d">源码 · Code</a></td>
+</tr>
+</table>
+
+**[山河入境 · 数字中国 3D 山河](https://ironadd.github.io/)**　·　[查找游线 · Find a route](https://ironadd.github.io/#routes)　·　[系列索引 · All 35 projects](https://github.com/ironadd/ironadd.github.io)
+
+---
+
+**[访问统计说明 · Privacy](https://ironadd.github.io/privacy.html)**　官方演示页只按日期和项目汇总浏览次数，不设置统计 Cookie。自行部署的副本不会上报。
+
+The official demo counts page views by day and project. No analytics cookies. Self-hosted copies do not report.
